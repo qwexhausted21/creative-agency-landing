@@ -33,3 +33,6 @@
 
 * <img width="403" height="855" alt="image" src="https://github.com/user-attachments/assets/c87402cc-cadd-4ab3-b20f-c995d81640a9" />
 
+## Статус проекта
+
+Демонстрационный сайт для портфолио. Развитие под заказ клиента.
